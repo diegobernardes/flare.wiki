@@ -1,0 +1,1 @@
+All time configurations follows the format defined at: https://golang.org/pkg/time/#ParseDuration
